@@ -41,7 +41,7 @@ export const foodCatalog = [
       'https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1571091718767-18b5b1457add?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1547584370-2cc98b811dc8?auto=format&fit=crop&w=1200&q=80',
+      'https://drive.google.com/uc?export=view&id=11bO-2uTuVp2-nDFUl3acnlFsjS4fpjeH',
       'https://images.unsplash.com/photo-1607013251379-e6eecfffe234?auto=format&fit=crop&w=1200&q=80'
     ],
     price: 320,
@@ -127,7 +127,7 @@ export const foodCatalog = [
     cuisine: 'North Indian',
     images: [
       'https://images.unsplash.com/photo-1631452180519-c014fe946bc7?auto=format&fit=crop&w=1200&q=80',
-      'https://images.unsplash.com/photo-1564349683136-77e08dba1ef7?auto=format&fit=crop&w=1200&q=80',
+      'https://imgs.search.brave.com/6HT1TWcqlNxP_XFzmo2skEfsrrYQ5uM7qRONVN2iOAE/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly90NC5m/dGNkbi5uZXQvanBn/LzEzLzA5LzI1Lzkx/LzM2MF9GXzEzMDky/NTkxODhfY0VLR3RH/NGlmSWhkeDkycURi/V1VET0J0Yk10Wlo1/OFguanBn',
       'https://images.unsplash.com/photo-1589647363585-f4a7d38779df?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1603894584373-5ac82b2ae398?auto=format&fit=crop&w=1200&q=80',
       'https://images.unsplash.com/photo-1626785774573-4b7993054296?auto=format&fit=crop&w=1200&q=80'
